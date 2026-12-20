@@ -1,0 +1,76 @@
+[
+  {
+    "name": "Pillow",
+    "version": "12.3.0",
+    "licenses": [
+      "licenses/dependencies/Pillow/licenses/LICENSE"
+    ],
+    "purpose": "runtime or asset preparation"
+  },
+  {
+    "name": "numpy",
+    "version": "2.5.3",
+    "licenses": [
+      "licenses/dependencies/numpy/licenses/LICENSE.txt",
+      "licenses/dependencies/numpy/licenses/numpy/_core/include/numpy/libdivide/LICENSE.txt",
+      "licenses/dependencies/numpy/licenses/numpy/_core/src/common/pythoncapi-compat/COPYING",
+      "licenses/dependencies/numpy/licenses/numpy/_core/src/highway/LICENSE",
+      "licenses/dependencies/numpy/licenses/numpy/_core/src/multiarray/dragon4_LICENSE.txt",
+      "licenses/dependencies/numpy/licenses/numpy/_core/src/npysort/x86-simd-sort/LICENSE.md",
+      "licenses/dependencies/numpy/licenses/numpy/_core/src/umath/svml/LICENSE",
+      "licenses/dependencies/numpy/licenses/numpy/fft/pocketfft/LICENSE.md",
+      "licenses/dependencies/numpy/licenses/numpy/linalg/lapack_lite/LICENSE.txt",
+      "licenses/dependencies/numpy/licenses/numpy/ma/LICENSE",
+      "licenses/dependencies/numpy/licenses/numpy/random/LICENSE.md",
+      "licenses/dependencies/numpy/licenses/numpy/random/src/distributions/LICENSE.md",
+      "licenses/dependencies/numpy/licenses/numpy/random/src/mt19937/LICENSE.md",
+      "licenses/dependencies/numpy/licenses/numpy/random/src/pcg64/LICENSE.md",
+      "licenses/dependencies/numpy/licenses/numpy/random/src/philox/LICENSE.md",
+      "licenses/dependencies/numpy/licenses/numpy/random/src/sfc64/LICENSE.md",
+      "licenses/dependencies/numpy/licenses/numpy/random/src/splitmix64/LICENSE.md"
+    ],
+    "purpose": "runtime or asset preparation"
+  },
+  {
+    "name": "opencv-python-headless",
+    "version": "5.0.0.93",
+    "licenses": [
+      "licenses/dependencies/opencv-python-headless/LICENSE-3RD-PARTY.txt",
+      "licenses/dependencies/opencv-python-headless/LICENSE.txt"
+    ],
+    "purpose": "runtime or asset preparation"
+  },
+  {
+    "name": "reportlab",
+    "version": "5.0.1",
+    "licenses": [
+      "licenses/dependencies/reportlab/licenses/LICENSE"
+    ],
+    "purpose": "runtime or asset preparation"
+  },
+  {
+    "name": "fonttools",
+    "version": "4.66.1",
+    "licenses": [
+      "licenses/dependencies/fonttools/licenses/LICENSE",
+      "licenses/dependencies/fonttools/licenses/LICENSE.external"
+    ],
+    "purpose": "runtime or asset preparation"
+  },
+  {
+    "name": "charset-normalizer",
+    "version": "3.5.2",
+    "licenses": [
+      "licenses/dependencies/charset-normalizer/licenses/LICENSE"
+    ],
+    "purpose": "runtime or asset preparation"
+  },
+  {
+    "name": "pypdf",
+    "version": "6.19.0",
+    "licenses": [
+      "licenses/dependencies/pypdf/licenses/LICENSE"
+    ],
+    "purpose": "verification only"
+  }
+]

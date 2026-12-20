@@ -1,0 +1,14 @@
+**/.DS_Store
+.venv
+.cloud
+.cache
+__pycache__
+projects
+exports
+assets
+qa
+dist
+notebook-data
+.git
+*.log
+.env*

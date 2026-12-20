@@ -1,0 +1,5 @@
+两个人像的AI预处理模拟，使用内置image_gen编辑副本；没有改动工作台默认算法。
+每组左右使用相同转换配置：240×300、最多64色、MARD221、natural、完整构图contain、自动人像去背景。两边分别识别，AI图像几何及分割结果可能变化；不是像素对齐的受控校色实验。第一张使用原项目裁切图，避免原始截屏边框影响构图。
+原图保留。生成式AI可能改变眼形、发丝、皮肤细节，不能保证身份像素级保持，也不能根据两个例子推断所有照片都会提升。
+提示词：
+Edit this exact portrait as conservative preparation for fuse-bead conversion. Preserve the person's identity, precise facial geometry, eye size/shape and gaze, nose, lips, expression, skin tone, hair silhouette, clothing, pose, camera angle and 4:5 framing. Only gently correct illumination and white balance, reduce fine photographic noise, soften tiny uneven skin color fluctuations across face/neck/shoulders while retaining true nose, cheek and jaw shading. Slightly reveal existing dark hair detail without inventing strands. Keep photographic realism and natural skin texture, not beauty filter, cartoon, flat colors, pixel/bead art or facial redesign. Keep background and all subject positions unchanged. No added text.

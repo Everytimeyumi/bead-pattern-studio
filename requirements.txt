@@ -1,0 +1,7 @@
+Pillow==12.3.0
+numpy==2.5.3
+opencv-python-headless==5.0.0.93
+reportlab==5.0.1
+fonttools==4.66.1
+
+keyring>=25,<26
